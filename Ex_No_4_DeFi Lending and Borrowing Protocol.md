@@ -93,5 +93,18 @@ Introduces risk management: overcollateralization and liquidation.
 
 Directly related to DeFi protocols like Aave and Compound.
 
+
+
+# OUTPUT
+
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-07 203238" src="https://github.com/user-attachments/assets/bc1fd112-c2e6-47b2-8886-bf90eeef3a75" />
+<img width="1920" height="1020" alt="1122" src="https://github.com/user-attachments/assets/419a0b7c-41dd-4128-ac03-6abb520f10fb" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-07 203102" src="https://github.com/user-attachments/assets/3b95c2b9-5048-4d18-b22e-a6b25d0a4e94" />
+
+
+
 # RESULT : 
+
+Successfully built a decentralized lending protocol where users can deposit assets to earn interest and borrow assets by providing collateral. This experiment introduces concepts like overcollateralization, liquidity pools, and interest accrual in DeFi.
 
